@@ -1,0 +1,15 @@
+nama = "Restu"
+kelas = "1KA10"
+umur = 18
+agama = "Islam"
+nilai = 79
+
+print ("Nama :" ,nama )
+print ("Kelas :" , kelas)
+print ("Umur :" , umur)
+print ("Agama :" , agama)
+
+if nilai >=85:
+    print ("lulus")
+else:
+    print ("ga lulus bego")
